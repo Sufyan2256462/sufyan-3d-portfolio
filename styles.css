@@ -39,7 +39,7 @@ a{color:inherit}
 .site-header{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   background:linear-gradient(180deg,rgba(7,8,18,.82),rgba(7,8,18,.45));border-bottom:1px solid rgba(255,255,255,.06)}
 .nav{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0}
-.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:1.3rem;letter-spacing:.02em}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:.02em;color:var(--text);white-space:nowrap}
 .brand img{border-radius:50%;border:2px solid var(--violet)}
 .brand-dot{color:var(--cyan)}
 .nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
@@ -184,7 +184,7 @@ a{color:inherit}
   .project-card p{min-height:0}
   .section{padding-top:4.5rem}
 }
-@media(max-width:420px){.stats,.pipeline{grid-template-columns:1fr 1fr}.stat dd{font-size:1.7rem}}
+@media(max-width:420px){.stats,.pipeline{grid-template-columns:1fr 1fr}.stat dd{font-size:1.7rem}.brand{font-size:1rem}.brand img{width:34px;height:34px}}
 
 /* ---- reduced motion ---- */
 @media(prefers-reduced-motion:reduce){
