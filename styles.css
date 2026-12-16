@@ -62,6 +62,9 @@ a{color:inherit}
 .hero-title .char{display:inline-block;will-change:transform}
 .gradient-text{background:linear-gradient(92deg,var(--violet),var(--cyan) 55%,var(--pink));
   -webkit-background-clip:text;background-clip:text;color:transparent}
+/* kinetic chars are transformed spans: gradient must clip per-char or text renders transparent */
+.gradient-text .char{background:linear-gradient(92deg,var(--violet),var(--cyan) 55%,var(--pink));
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .hero-role{font-size:clamp(1.15rem,2.6vw,1.55rem);max-width:44rem;font-weight:500}
 .hero-role strong{color:var(--cyan)}
 .hero-bio{color:var(--muted);max-width:42rem;margin-top:.7rem}
