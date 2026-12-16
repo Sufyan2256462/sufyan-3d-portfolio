@@ -1,0 +1,133 @@
+{
+  "dailyQueue": [
+    {
+      "description": "Upload a resume, get a score, missing keywords and improvement tips powered by AI.",
+      "status": "In progress",
+      "tech": [
+        "AI",
+        "Web"
+      ],
+      "title": "AI Resume Analyzer"
+    },
+    {
+      "description": "Practice interviews with AI-generated questions, a timer and instant feedback on your answers.",
+      "status": "Coming soon",
+      "tech": [
+        "AI",
+        "Web"
+      ],
+      "title": "AI Interview Simulator"
+    },
+    {
+      "description": "This very site \u2014 Three.js hero, GSAP motion and a project grid that grows every day.",
+      "status": "You're looking at it",
+      "tech": [
+        "Three.js",
+        "GSAP"
+      ],
+      "title": "3D Motion Portfolio"
+    }
+  ],
+  "profile": {
+    "github": "https://github.com/Sufyan2256462",
+    "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
+    "name": "Muhammad Sufyan",
+    "publicRepos": 17
+  },
+  "projects": [
+    {
+      "accent": "#7c5cff",
+      "category": "Web",
+      "description": "Animated landing page plus a mini social network \u2014 posts, profiles and interactions built with Express.js, MongoDB and vanilla JavaScript.",
+      "github": "https://github.com/Sufyan2256462/Apecify_Social_Media_Mini",
+      "live": null,
+      "tech": [
+        "Express.js",
+        "MongoDB",
+        "JavaScript"
+      ],
+      "title": "Apecify Social Media Mini"
+    },
+    {
+      "accent": "#00d4ff",
+      "category": "Web",
+      "description": "Full-stack school management system built with React and Node.js \u2014 managing students, classes and school operations in one dashboard.",
+      "github": "https://github.com/Sufyan2256462/Apecify_Full_Stack_MS",
+      "live": null,
+      "tech": [
+        "React",
+        "Node.js",
+        "Full-Stack"
+      ],
+      "title": "Apecify School Management System"
+    },
+    {
+      "accent": "#ff5ca8",
+      "category": "AI",
+      "description": "AI chatbot that detects your mood from text and replies with GPT-powered responses matched to how you feel.",
+      "github": "https://github.com/Sufyan2256462/Mood-Bot",
+      "live": null,
+      "tech": [
+        "OpenAI API",
+        "GPT",
+        "Chatbot"
+      ],
+      "title": "Mood-Bot"
+    },
+    {
+      "accent": "#ffb35c",
+      "category": "3D",
+      "description": "A creative studio experience for building and exploring 3D content in the browser, written in TypeScript.",
+      "github": "https://github.com/Sufyan2256462/3d_createrstudio",
+      "live": null,
+      "tech": [
+        "TypeScript",
+        "3D",
+        "WebGL"
+      ],
+      "title": "3D Creator Studio"
+    },
+    {
+      "accent": "#3dffb0",
+      "category": "AI",
+      "description": "Smart scanner for medical billing documents \u2014 turning paper bills into structured digital data, built with TypeScript.",
+      "github": "https://github.com/Sufyan2256462/Medical_billing_Smart_Scanner",
+      "live": null,
+      "tech": [
+        "TypeScript",
+        "Scanner",
+        "Healthcare"
+      ],
+      "title": "Medical Billing Smart Scanner"
+    },
+    {
+      "accent": "#5c8dff",
+      "category": "Mobile",
+      "description": "Flutter app that generates quizzes automatically with AI \u2014 pick a topic and get questions instantly, built with Dart.",
+      "github": "https://github.com/Sufyan2256462/Quiz_Genrator_using_ai",
+      "live": null,
+      "tech": [
+        "Flutter",
+        "Dart",
+        "AI"
+      ],
+      "title": "Quiz Generator using AI"
+    }
+  ],
+  "skills": [
+    "React",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Flutter",
+    "Dart",
+    "Firebase",
+    "OpenAI API",
+    "TypeScript",
+    "JavaScript",
+    "Three.js",
+    "GSAP",
+    "REST APIs",
+    "Git & GitHub"
+  ]
+}
