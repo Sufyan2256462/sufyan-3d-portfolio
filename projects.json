@@ -1,15 +1,6 @@
 {
   "dailyQueue": [
     {
-      "description": "Upload a resume, get a score, missing keywords and improvement tips powered by AI.",
-      "status": "In progress",
-      "tech": [
-        "AI",
-        "Web"
-      ],
-      "title": "AI Resume Analyzer"
-    },
-    {
       "description": "Practice interviews with AI-generated questions, a timer and instant feedback on your answers.",
       "status": "Coming soon",
       "tech": [
@@ -32,9 +23,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 19
+    "publicRepos": 20
   },
   "projects": [
+    {
+      "accent": "#ff5ca8",
+      "category": "AI",
+      "description": "Paste a resume and job description to get an ATS score, keyword match, matched/missing skills and a prioritised fix list — all in your browser.",
+      "github": "https://github.com/Sufyan2256462/resumelens-ai-resume-analyzer",
+      "live": "https://resumelens-ai-resume-analyzer-chi.vercel.app",
+      "tech": [
+        "JavaScript",
+        "PDF.js",
+        "AI"
+      ],
+      "title": "ResumeLens — AI Resume Analyzer"
+    },
     {
       "accent": "#00d4ff",
       "category": "AI",
