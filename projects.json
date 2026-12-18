@@ -19,7 +19,7 @@
       "title": "AI Interview Simulator"
     },
     {
-      "description": "This very site \u2014 Three.js hero, GSAP motion and a project grid that grows every day.",
+      "description": "This very site — Three.js hero, GSAP motion and a project grid that grows every day.",
       "status": "You're looking at it",
       "tech": [
         "Three.js",
@@ -32,13 +32,26 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 17
+    "publicRepos": 19
   },
   "projects": [
     {
+      "accent": "#00d4ff",
+      "category": "AI",
+      "description": "Turn notes or a PDF into an instant summary, auto-generated quiz, flashcards and ask-your-notes Q&A — a complete AI study kit in one click.",
+      "github": "https://github.com/Sufyan2256462/studyspark-ai-study-assistant",
+      "live": "https://studyspark-ai-study-assistant.vercel.app",
+      "tech": [
+        "JavaScript",
+        "PDF.js",
+        "AI"
+      ],
+      "title": "StudySpark — AI Study Assistant"
+    },
+    {
       "accent": "#7c5cff",
       "category": "Web",
-      "description": "Animated landing page plus a mini social network \u2014 posts, profiles and interactions built with Express.js, MongoDB and vanilla JavaScript.",
+      "description": "Animated landing page plus a mini social network — posts, profiles and interactions built with Express.js, MongoDB and vanilla JavaScript.",
       "github": "https://github.com/Sufyan2256462/Apecify_Social_Media_Mini",
       "live": null,
       "tech": [
@@ -51,7 +64,7 @@
     {
       "accent": "#00d4ff",
       "category": "Web",
-      "description": "Full-stack school management system built with React and Node.js \u2014 managing students, classes and school operations in one dashboard.",
+      "description": "Full-stack school management system built with React and Node.js — managing students, classes and school operations in one dashboard.",
       "github": "https://github.com/Sufyan2256462/Apecify_Full_Stack_MS",
       "live": null,
       "tech": [
@@ -90,7 +103,7 @@
     {
       "accent": "#3dffb0",
       "category": "AI",
-      "description": "Smart scanner for medical billing documents \u2014 turning paper bills into structured digital data, built with TypeScript.",
+      "description": "Smart scanner for medical billing documents — turning paper bills into structured digital data, built with TypeScript.",
       "github": "https://github.com/Sufyan2256462/Medical_billing_Smart_Scanner",
       "live": null,
       "tech": [
@@ -103,7 +116,7 @@
     {
       "accent": "#5c8dff",
       "category": "Mobile",
-      "description": "Flutter app that generates quizzes automatically with AI \u2014 pick a topic and get questions instantly, built with Dart.",
+      "description": "Flutter app that generates quizzes automatically with AI — pick a topic and get questions instantly, built with Dart.",
       "github": "https://github.com/Sufyan2256462/Quiz_Genrator_using_ai",
       "live": null,
       "tech": [
