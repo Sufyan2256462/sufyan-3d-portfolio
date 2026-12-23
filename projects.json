@@ -23,9 +23,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 22
+    "publicRepos": 23
   },
   "projects": [
+    {
+      "accent": "#2ee6a8",
+      "category": "AI",
+      "description": "Smart expense coach — type expenses in English or Roman Urdu (\"chai 150\", \"bijli bill 8,400\"), get auto-categorisation, money health score, budget bars, month-end forecast and savings-goal planner.",
+      "github": "https://github.com/Sufyan2256462/paisaplan-ai",
+      "live": "https://paisaplan-ai.vercel.app",
+      "tech": [
+        "JavaScript",
+        "AI",
+        "FinTech"
+      ],
+      "title": "PaisaPlan AI — Smart Expense Coach"
+    },
     {
       "accent": "#3dffb0",
       "category": "AI",
