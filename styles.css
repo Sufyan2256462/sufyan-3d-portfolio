@@ -64,8 +64,12 @@ h1 em,h2 em{color:var(--terra);font-style:italic}
 .section-head p:last-child{color:var(--ink-2);font-size:1.08rem}
 .section-tag{color:var(--terra);margin:0}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.service-card{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:30px;min-height:360px;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
-.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.service-card{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:30px;min-height:360px;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);background:var(--emerald);color:#fff;border-color:var(--emerald)}
+.service-card:hover .service-number{color:var(--gold)}
+.service-card:hover p{color:#e4f0e9}
+.service-card:hover ul{border-color:rgba(255,255,255,.28)}
+.service-card:hover li::before{color:var(--gold)}
 .service-card-featured{background:var(--emerald);color:#fff;border-color:var(--emerald)}
 .service-number{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--terra)}
 .service-card-featured .service-number{color:var(--gold)}
