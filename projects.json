@@ -23,9 +23,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 23
+    "publicRepos": 24
   },
   "projects": [
+    {
+      "accent": "#c8502e",
+      "category": "Web",
+      "description": "Independent concept demo (not affiliated/endorsed): cafe + online shop website concept for a newly opened London artisan crumpet cafe — menu highlights, searchable shop, cart, wishlist and demo checkout.",
+      "github": "https://github.com/Sufyan2256462/jones-crumpets-concept",
+      "live": "https://sufyan2256462.github.io/jones-crumpets-concept/",
+      "tech": [
+        "JavaScript",
+        "E-commerce",
+        "Responsive"
+      ],
+      "title": "Jones' Crumpets — Concept Cafe & Shop"
+    },
     {
       "accent": "#2ee6a8",
       "category": "AI",
