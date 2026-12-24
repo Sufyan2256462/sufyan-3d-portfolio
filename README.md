@@ -1,109 +1,56 @@
-# Muhammad Sufyan — 3D Motion Portfolio
+# Muhammad Sufyan — Portfolio
 
-A dark, cinematic, motion-first portfolio for **Muhammad Sufyan** — CS student,
-Web & App Developer (MERN Stack · Flutter · Firebase · OpenAI API Integration),
-App Development Intern at NEi.
+Client-facing portfolio for **Muhammad Sufyan**, a full-stack web and app developer in Islamabad building startup websites, e-commerce experiences, MERN/Flutter apps and AI-powered products.
 
-- GitHub: https://github.com/Sufyan2256462 (17 public repositories)
-- Live: _deploy to Vercel and paste the URL here_
-- LinkedIn: _add URL here, then swap the placeholder buttons (see below)_
+- Live: https://sufyan-3d-portfolio.vercel.app
+- GitHub: https://github.com/Sufyan2256462
+- LinkedIn: https://www.linkedin.com/in/m-sufyan-80750a2b0/
 
-## What's inside
+## Design
+
+Warm editorial paper, deep green ink, emerald and terracotta — chosen to feel professional and memorable for international startup clients without generic neon gradients. Typography pairs Fraunces display serif with Manrope and JetBrains Mono labels.
+
+## Files
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Page structure: hero, about, projects, daily build, contact |
-| `styles.css` | Dark cinematic theme, responsive layout, reduced-motion support |
-| `script.js` | Three.js 3D hero, GSAP scroll motion, filters, card tilt, data rendering |
-| `projects.json` | **Edit this to add projects** — no code changes needed |
+| `index.html` | Hero, services, selected work, daily concepts, process, about and contact |
+| `styles.css` | Responsive design system, accessible focus/contrast, reduced-motion support |
+| `script.js` | Renders `projects.json`, dynamic category filters, stats, ticker and reveal motion |
+| `projects.json` | Source of truth for profile stats, skills, projects and daily queue |
+| `profile.jpg` | Muhammad Sufyan's portrait |
 
-No build step. Three.js + GSAP load from CDN, with graceful fallbacks:
-if the CDNs or WebGL fail, the CSS aurora background and fully visible
-content remain. `prefers-reduced-motion` disables the 3D scene and animations.
+No build step and no heavy animation libraries. Content remains visible if JavaScript or web fonts fail.
+
+## Add a project
+
+Add one object to the top of `"projects"` in `projects.json`:
+
+```json
+{
+  "title": "Example Startup Website Concept",
+  "description": "Original independent concept demo for a newly launched business.",
+  "category": "Website",
+  "tech": ["HTML", "CSS", "JavaScript"],
+  "github": "https://github.com/Sufyan2256462/example",
+  "live": "https://example.vercel.app",
+  "accent": "#0b6b57"
+}
+```
+
+New categories automatically get a filter button. Use `"live": null` when there is no live demo; never invent a URL, client, review, statistic or result. Independent concept work must be labelled as such.
+
+Update `profile.publicRepos` when the verified GitHub count changes. Featured-build and live-demo counts are calculated from `projects.json`.
 
 ## Run locally
 
-Just open `index.html` in a browser — it works as a static file
-(`script.js` contains a fallback copy of the data, because browsers block
-`fetch()` of JSON from `file://`).
-
-For the exact deployed behaviour, serve it:
-
 ```bash
-cd sufyan-3d-portfolio
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-## Deploy to Vercel
+Opening `index.html` as a file also works through the fallback data in `script.js`, but the deployed site always reads `projects.json` first.
 
-**Option A — GitHub import (recommended for daily updates)**
+## Deploy
 
-1. Push this folder to a GitHub repo, e.g. `Sufyan2256462/3d-portfolio`.
-2. Go to [vercel.com/new](https://vercel.com/new) → **Import** that repo.
-3. Framework Preset: **Other**. Build Command: *(empty)*. Output Directory: *(empty / root)*.
-4. Click **Deploy**. You get a free `https://<project>.vercel.app` URL.
-5. Every future `git push` auto-deploys — perfect for the daily project rhythm.
-
-**Option B — Vercel CLI**
-
-```bash
-npm i -g vercel
-cd sufyan-3d-portfolio
-vercel --prod
-```
-
-**Custom domain:** Vercel project → Settings → Domains → add your domain
-and follow the DNS instructions. The free `*.vercel.app` subdomain works
-until then.
-
-## Add a daily project (the 30-second workflow)
-
-1. Build the project, push its code to GitHub, deploy it (get the live URL).
-2. Open **`projects.json`** and add one object at the **top** of `"projects"`:
-
-```json
-{
-  "title": "AI Resume Analyzer",
-  "description": "Upload a resume, get a score, missing keywords and AI improvement tips.",
-  "category": "AI",
-  "tech": ["React", "Node.js", "OpenAI API"],
-  "github": "https://github.com/Sufyan2256462/ai-resume-analyzer",
-  "live": "https://ai-resume-analyzer.vercel.app",
-  "accent": "#7c5cff"
-}
-```
-
-3. Remove it from `"dailyQueue"` if it was queued there, add the next idea.
-4. Commit + push → Vercel redeploys automatically. Done.
-
-Field notes:
-
-- `category` drives the filter buttons — use `Web`, `AI`, `Mobile` or `3D`
-  (a new category works too, it just won't have a filter button until you
-  add one in `index.html`).
-- `live: null` shows "Live demo soon" instead of a link — never fake a URL.
-- `accent` is the card's glow colour (any hex).
-- Keep `FALLBACK_DATA` in `script.js` roughly in sync if you want the
-  `file://` preview to match; the deployed site always reads `projects.json`.
-
-## Add the LinkedIn link
-
-Search `index.html` for `data-placeholder="linkedin"` (two buttons: hero +
-contact). Replace `href="#"` with the real LinkedIn URL and remove the
-`btn-placeholder` class and "— soon" text. Also set `"linkedin"` in
-`projects.json` for the record.
-
-## Featured projects
-
-Real repositories, linked to source: Apecify Social Media Mini, Apecify
-School Management System, Mood-Bot, 3D Creator Studio, Medical Billing
-Smart Scanner, Quiz Generator using AI. Queued next: AI Resume Analyzer,
-AI Interview Simulator.
-
-## Accessibility & performance
-
-Semantic HTML, skip link, alt text, visible focus states, keyboard-friendly
-filters/nav, `prefers-reduced-motion` respected, particle count reduced on
-mobile, rendering pauses when the tab is hidden, no build tooling, and the
-whole site is four small files plus two CDN libraries.
+This repository is connected to Vercel. Pushing to `main` triggers a production deployment to https://sufyan-3d-portfolio.vercel.app.
