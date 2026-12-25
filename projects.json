@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept cafe + online shop for a newly opened London crumpet cafe, with real photographic imagery, searchable shop, wishlist and cart.",
+      "description": "Independent concept florist + gift shop for a Bedford station florist with workshops, with photorealistic concept imagery, searchable shop, wishlist and cart.",
       "status": "Live concept",
       "tech": [
         "E-commerce",
         "Responsive",
         "JavaScript"
       ],
-      "title": "Jones' Crumpets — Concept Cafe & Shop"
+      "title": "Bloom Bar Bedford — Concept Florist & Shop"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 24
+    "publicRepos": 25
   },
   "projects": [
+    {
+      "accent": "#d94f6a",
+      "category": "Web",
+      "description": "Independent concept demo (not affiliated/endorsed): florist + gift shop website concept for Bloom Bar Bedford, a station florist with workshops and a social purpose — searchable shop, cart, wishlist and demo checkout.",
+      "github": "https://github.com/Sufyan2256462/bloom-bar-bedford-concept",
+      "live": "https://sufyan2256462.github.io/bloom-bar-bedford-concept/",
+      "tech": [
+        "JavaScript",
+        "E-commerce",
+        "Responsive"
+      ],
+      "title": "Bloom Bar Bedford — Concept Florist & Shop"
+    },
     {
       "accent": "#c8502e",
       "category": "Web",
