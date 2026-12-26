@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept florist + gift shop for a Bedford station florist with workshops, with photorealistic concept imagery, searchable shop, wishlist and cart.",
+      "description": "Independent concept bookshop + café for a Bispham bookshop with book clubs, with photorealistic concept imagery, searchable shop, wishlist and basket.",
       "status": "Live concept",
       "tech": [
         "E-commerce",
         "Responsive",
         "JavaScript"
       ],
-      "title": "Bloom Bar Bedford — Concept Florist & Shop"
+      "title": "Leaves and Lattes — Concept Bookshop & Café"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 25
+    "publicRepos": 26
   },
   "projects": [
+    {
+      "accent": "#234d33",
+      "category": "Web",
+      "description": "Independent concept demo (not affiliated/endorsed): bookshop + café website concept for Leaves and Lattes, Bispham — searchable demo shop, basket, wishlist, book clubs and demo checkout.",
+      "github": "https://github.com/Sufyan2256462/leaves-and-lattes-concept",
+      "live": "https://sufyan2256462.github.io/leaves-and-lattes-concept/",
+      "tech": [
+        "JavaScript",
+        "E-commerce",
+        "Responsive"
+      ],
+      "title": "Leaves and Lattes — Concept Bookshop & Café"
+    },
     {
       "accent": "#d94f6a",
       "category": "Web",
