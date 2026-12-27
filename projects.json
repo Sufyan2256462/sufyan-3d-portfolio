@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept bookshop + café for a Bispham bookshop with book clubs, with photorealistic concept imagery, searchable shop, wishlist and basket.",
+      "description": "Independent concept community website for House of B.E.A.M, Melbourne — styling, mentoring and events supporting women through life transitions, with interactive get-involved pathways.",
       "status": "Live concept",
       "tech": [
-        "E-commerce",
+        "Community",
         "Responsive",
         "JavaScript"
       ],
-      "title": "Leaves and Lattes — Concept Bookshop & Café"
+      "title": "House of B.E.A.M — Concept Community Website"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 26
+    "publicRepos": 27
   },
   "projects": [
+    {
+      "accent": "#4a1436",
+      "category": "Web",
+      "description": "Independent concept demo (not affiliated/endorsed): community website concept for House of B.E.A.M, a newly launched Melbourne grassroots community using styling, mentoring and events to support women — interactive pathways and demo contact form.",
+      "github": "https://github.com/Sufyan2256462/house-of-beam-concept",
+      "live": "https://sufyan2256462.github.io/house-of-beam-concept/",
+      "tech": [
+        "JavaScript",
+        "Responsive",
+        "Community"
+      ],
+      "title": "House of B.E.A.M — Concept Community Website"
+    },
     {
       "accent": "#234d33",
       "category": "Web",
