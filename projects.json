@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept community website for House of B.E.A.M, Melbourne — styling, mentoring and events supporting women through life transitions, with interactive get-involved pathways.",
+      "description": "Independent concept website for Fur & Glow, Altrincham — boutique one-dog-one-groomer dog grooming with a wellness pantry demo shop and booking enquiry.",
       "status": "Live concept",
       "tech": [
-        "Community",
+        "E-commerce",
         "Responsive",
         "JavaScript"
       ],
-      "title": "House of B.E.A.M — Concept Community Website"
+      "title": "Fur & Glow — Concept Dog Grooming & Pantry"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 27
+    "publicRepos": 28
   },
   "projects": [
+    {
+      "accent": "#17453c",
+      "category": "Web",
+      "description": "Independent concept demo (not affiliated/endorsed): boutique dog grooming + wellness pantry website concept for Fur & Glow, Altrincham — one-dog-one-groomer booking enquiry, searchable demo pantry shop, basket, wishlist and demo checkout.",
+      "github": "https://github.com/Sufyan2256462/fur-and-glow-concept",
+      "live": "https://sufyan2256462.github.io/fur-and-glow-concept/",
+      "tech": [
+        "JavaScript",
+        "E-commerce",
+        "Responsive"
+      ],
+      "title": "Fur & Glow — Concept Dog Grooming & Pantry"
+    },
     {
       "accent": "#4a1436",
       "category": "Web",
