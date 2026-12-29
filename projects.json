@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept website for Fur & Glow, Altrincham — boutique one-dog-one-groomer dog grooming with a wellness pantry demo shop and booking enquiry.",
+      "description": "Independent concept website for Ellen's Cafe & Eatery, Saint John — family-run all-day breakfast and waffle eatery with searchable menu, demo pre-order basket and catering enquiry.",
       "status": "Live concept",
       "tech": [
         "E-commerce",
         "Responsive",
         "JavaScript"
       ],
-      "title": "Fur & Glow — Concept Dog Grooming & Pantry"
+      "title": "Ellen's Cafe & Eatery — Concept Family Cafe"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 28
+    "publicRepos": 29
   },
   "projects": [
+    {
+      "accent": "#7a1e2b",
+      "category": "Web",
+      "description": "Independent concept demo (not affiliated/endorsed): family cafe website concept for Ellen's Cafe & Eatery, Saint John — searchable menu, wishlist, demo pre-order basket and catering enquiry.",
+      "github": "https://github.com/Sufyan2256462/ellens-cafe-eatery-concept",
+      "live": "https://sufyan2256462.github.io/ellens-cafe-eatery-concept/",
+      "tech": [
+        "JavaScript",
+        "E-commerce",
+        "Responsive"
+      ],
+      "title": "Ellen's Cafe & Eatery — Concept Family Cafe"
+    },
     {
       "accent": "#17453c",
       "category": "Web",
