@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 30
+    "publicRepos": 31
   },
   "projects": [
+    {
+      "accent": "#0b6b57",
+      "category": "AI",
+      "description": "AI calling agent browser demo for small businesses — simulated live call with voice replies, booking flow, live transcript, lead capture and call summary for restaurant, clinic and salon scenarios.",
+      "github": "https://github.com/Sufyan2256462/ringready-ai-calling-agent",
+      "live": "https://sufyan2256462.github.io/ringready-ai-calling-agent/",
+      "tech": [
+        "AI Voice Agent",
+        "Web Speech API",
+        "JavaScript"
+      ],
+      "title": "RingReady AI — AI Calling Agent Demo"
+    },
     {
       "accent": "#8a4b1f",
       "category": "Web",
