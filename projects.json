@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept website for Lord Street Bakery, Southport — newly opened independent bakery with searchable counter menu, demo pre-order basket and clear find-us directions.",
+      "description": "Independent concept website for The Broken Wheel, New Cross — newly reopened heritage pub with AI voice booking concierge, Sunday roast reservations and cask taste recommender.",
       "status": "Live concept",
       "tech": [
-        "E-commerce",
+        "AI Voice",
         "Responsive",
         "JavaScript"
       ],
-      "title": "Lord Street Bakery — Concept Bakery & Pre-order"
+      "title": "The Broken Wheel — Concept Pub & AI Concierge"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 31
+    "publicRepos": 32
   },
   "projects": [
+    {
+      "accent": "#571e18",
+      "category": "AI",
+      "description": "Independent concept demo (not affiliated/endorsed): heritage pub website concept for The Broken Wheel, New Cross, London — full-bleed hero, Sunday roast booking, cask taste recommender and Wheelie, an AI voice booking concierge demo.",
+      "github": "https://github.com/Sufyan2256462/the-broken-wheel-concept",
+      "live": "https://sufyan2256462.github.io/the-broken-wheel-concept/",
+      "tech": [
+        "AI Voice Agent",
+        "Web Speech API",
+        "JavaScript"
+      ],
+      "title": "The Broken Wheel — Concept Pub & AI Concierge"
+    },
     {
       "accent": "#0b6b57",
       "category": "AI",
