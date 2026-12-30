@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept website for Ellen's Cafe & Eatery, Saint John — family-run all-day breakfast and waffle eatery with searchable menu, demo pre-order basket and catering enquiry.",
+      "description": "Independent concept website for Lord Street Bakery, Southport — newly opened independent bakery with searchable counter menu, demo pre-order basket and clear find-us directions.",
       "status": "Live concept",
       "tech": [
         "E-commerce",
         "Responsive",
         "JavaScript"
       ],
-      "title": "Ellen's Cafe & Eatery — Concept Family Cafe"
+      "title": "Lord Street Bakery — Concept Bakery & Pre-order"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -21,8 +21,8 @@
       "title": "Startup Website Portfolio"
     },
     {
-      "description": "A new verified startup or small business is researched every day, then turned into a professional website or store concept.",
-      "status": "New concept daily",
+      "description": "Two new verified startups or small businesses are researched every day, then turned into professional website or store concepts.",
+      "status": "New concepts twice daily",
       "tech": [
         "Research",
         "Design",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 29
+    "publicRepos": 30
   },
   "projects": [
+    {
+      "accent": "#8a4b1f",
+      "category": "Web",
+      "description": "Independent concept demo (not affiliated/endorsed): bakery website concept for Lord Street Bakery, Southport — searchable counter menu, demo pre-order basket, find-us directions and enquiry form.",
+      "github": "https://github.com/Sufyan2256462/lord-street-bakery-concept",
+      "live": "https://sufyan2256462.github.io/lord-street-bakery-concept/",
+      "tech": [
+        "JavaScript",
+        "E-commerce",
+        "Responsive"
+      ],
+      "title": "Lord Street Bakery — Concept Bakery & Pre-order"
+    },
     {
       "accent": "#7a1e2b",
       "category": "Web",
