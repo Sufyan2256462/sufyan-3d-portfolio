@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept website for The Broken Wheel, New Cross — newly reopened heritage pub with AI voice booking concierge, Sunday roast reservations and cask taste recommender.",
+      "description": "Independent concept website for Lou's Beauty Lounge, Stone — newly opened beauty lounge with AI Glow Finder treatment recommender and demo booking assistant.",
       "status": "Live concept",
       "tech": [
-        "AI Voice",
+        "AI Recommender",
         "Responsive",
         "JavaScript"
       ],
-      "title": "The Broken Wheel — Concept Pub & AI Concierge"
+      "title": "Lou's Beauty Lounge — Concept Beauty & AI Glow Finder"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 32
+    "publicRepos": 33
   },
   "projects": [
+    {
+      "accent": "#b96a52",
+      "category": "AI",
+      "description": "Independent concept demo (not affiliated/endorsed): beauty lounge website concept for Lou's Beauty Lounge, Stone — editorial arch-mask design, treatment menu, founder story and Glow Finder, an AI treatment recommender + demo booking assistant.",
+      "github": "https://github.com/Sufyan2256462/lous-beauty-lounge-concept",
+      "live": "https://sufyan2256462.github.io/lous-beauty-lounge-concept/",
+      "tech": [
+        "AI Recommender",
+        "JavaScript",
+        "Responsive"
+      ],
+      "title": "Lou's Beauty Lounge — Concept Beauty & AI Glow Finder"
+    },
     {
       "accent": "#571e18",
       "category": "AI",
