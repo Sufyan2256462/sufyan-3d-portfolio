@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept website for Lou's Beauty Lounge, Stone — newly opened beauty lounge with AI Glow Finder treatment recommender and demo booking assistant.",
+      "description": "Independent concept website for Studio.ninetynine, Heysham — newly opened dance studio with 3D scroll film, AI Class & Hire Finder and studio-hire quote builder.",
       "status": "Live concept",
       "tech": [
-        "AI Recommender",
-        "Responsive",
+        "3D Scroll",
+        "AI Finder",
         "JavaScript"
       ],
-      "title": "Lou's Beauty Lounge — Concept Beauty & AI Glow Finder"
+      "title": "Studio.ninetynine — Concept Dance Studio & AI Finder"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 33
+    "publicRepos": 34
   },
   "projects": [
+    {
+      "accent": "#f0a832",
+      "category": "AI",
+      "description": "Independent concept demo (not affiliated/endorsed): dance studio + creative-space hire website concept for Studio.ninetynine, Heysham — cinematic charcoal/amber stage design, pinned 3D mirror-wall scroll film, hire quote builder and AI Class & Hire Finder.",
+      "github": "https://github.com/Sufyan2256462/studio-ninetynine-concept",
+      "live": "https://sufyan2256462.github.io/studio-ninetynine-concept/",
+      "tech": [
+        "3D Scroll",
+        "AI Finder",
+        "JavaScript"
+      ],
+      "title": "Studio.ninetynine — Concept Dance Studio & AI Finder"
+    },
     {
       "accent": "#b96a52",
       "category": "AI",
