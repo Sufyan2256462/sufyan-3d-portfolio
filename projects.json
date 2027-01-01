@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept website for Studio.ninetynine, Heysham — newly opened dance studio with 3D scroll film, AI Class & Hire Finder and studio-hire quote builder.",
+      "description": "Independent concept website for OXBREW, Oxford — newly opened brewery, taproom and smokehouse with 3D chapter scroll film, AI Pairing Pint assistant and demo platter builder.",
       "status": "Live concept",
       "tech": [
         "3D Scroll",
-        "AI Finder",
+        "AI Pairing",
         "JavaScript"
       ],
-      "title": "Studio.ninetynine — Concept Dance Studio & AI Finder"
+      "title": "OXBREW Oxford — Concept Brewery & AI Pairing"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 34
+    "publicRepos": 35
   },
   "projects": [
+    {
+      "accent": "#5c1a1b",
+      "category": "AI",
+      "description": "Independent concept demo (not affiliated/endorsed): brewery, taproom & smokehouse website concept for OXBREW, Oxford — literary-chapter editorial design, pinned 3D chapter scroll film, live tap-list concept, platter builder and The Pairing Pint, an AI beer-and-plate pairing assistant.",
+      "github": "https://github.com/Sufyan2256462/oxbrew-concept",
+      "live": "https://sufyan2256462.github.io/oxbrew-concept/",
+      "tech": [
+        "3D Scroll",
+        "AI Pairing",
+        "JavaScript"
+      ],
+      "title": "OXBREW Oxford — Concept Brewery & AI Pairing"
+    },
     {
       "accent": "#f0a832",
       "category": "AI",
