@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept website for OXBREW, Oxford — newly opened brewery, taproom and smokehouse with 3D chapter scroll film, AI Pairing Pint assistant and demo platter builder.",
+      "description": "Independent concept website for The Monty UK, Grantham — newly opened homeware, gifts and houseplants shop with 3D shelf scroll film, AI Plant & Gift Finder and workshop demo booking.",
       "status": "Live concept",
       "tech": [
         "3D Scroll",
-        "AI Pairing",
+        "AI Finder",
         "JavaScript"
       ],
-      "title": "OXBREW Oxford — Concept Brewery & AI Pairing"
+      "title": "The Monty UK Grantham — Concept Homeware & AI Gift Finder"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 35
+    "publicRepos": 36
   },
   "projects": [
+    {
+      "accent": "#ff4f81",
+      "category": "AI",
+      "description": "Independent concept demo (not affiliated/endorsed): colourful homeware, gifts and houseplants website concept for The Monty UK, Grantham — maximalist colour-block design, pinned 3D shelf-carousel scroll film, concept shop with demo basket and AI Plant & Gift Finder.",
+      "github": "https://github.com/Sufyan2256462/the-monty-uk-concept",
+      "live": "https://sufyan2256462.github.io/the-monty-uk-concept/",
+      "tech": [
+        "3D Scroll",
+        "AI Finder",
+        "JavaScript"
+      ],
+      "title": "The Monty UK Grantham — Concept Homeware & AI Gift Finder"
+    },
     {
       "accent": "#5c1a1b",
       "category": "AI",
