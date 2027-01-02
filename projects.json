@@ -1,14 +1,14 @@
 {
   "dailyQueue": [
     {
-      "description": "Independent concept website for The Monty UK, Grantham — newly opened homeware, gifts and houseplants shop with 3D shelf scroll film, AI Plant & Gift Finder and workshop demo booking.",
+      "description": "Independent concept website for Meret, Marylebone — newly soft-launched bean-to-bar chocolate shop and café with wrapper-unfold 3D scroll film, AI percentage finder and demo shop.",
       "status": "Live concept",
       "tech": [
         "3D Scroll",
         "AI Finder",
         "JavaScript"
       ],
-      "title": "The Monty UK Grantham — Concept Homeware & AI Gift Finder"
+      "title": "Meret Chocolate Marylebone — Concept Bean-to-Bar & AI Finder"
     },
     {
       "description": "This very site — a client-focused portfolio for startup websites, online stores and AI products, updated as new concepts ship.",
@@ -35,9 +35,22 @@
     "github": "https://github.com/Sufyan2256462",
     "linkedin": "https://www.linkedin.com/in/m-sufyan-80750a2b0/",
     "name": "Muhammad Sufyan",
-    "publicRepos": 36
+    "publicRepos": 37
   },
   "projects": [
+    {
+      "accent": "#c8102e",
+      "category": "AI",
+      "description": "Independent concept demo (not affiliated/endorsed): bean-to-bar chocolate shop + café website concept for Meret, Marylebone, London — scarlet/cream surrealist gallery design, pinned wrapper-unfold 3D scroll film, demo bar shop and an AI percentage finder matching visitors to the reported 80–100% range.",
+      "github": "https://github.com/Sufyan2256462/meret-chocolate-concept",
+      "live": "https://sufyan2256462.github.io/meret-chocolate-concept/",
+      "tech": [
+        "3D Scroll",
+        "AI Finder",
+        "JavaScript"
+      ],
+      "title": "Meret Chocolate Marylebone — Concept Bean-to-Bar & AI Finder"
+    },
     {
       "accent": "#ff4f81",
       "category": "AI",
